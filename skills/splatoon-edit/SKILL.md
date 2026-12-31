@@ -17,6 +17,7 @@ description: 为斯普拉遁、Splatoon、喷喷、喷3、喷射战士实机或�
 | 当前环节 / 问题 | 先读专章（按需加载） |
 |---|---|
 | 公共开工、交付、120fps 保帧、特效去重与 A/B 验收 | [开工与审片](../producer-director/references/workflow-local.md) · [剪辑交付](../producer-director/references/delivery.md) |
+| 两优相权与具体剪口帧（早切/峰值/晚切/不切） | [决策仲裁与剪口](../producer-director/references/cut-decisions.md) |
 | 跨模式可选署名、原生微光 HUD、表情摆位与角色核查 | [喷喷专项](../producer-director/references/splatoon.md) |
 | 对战射击枪（小枪）逐目标读片、确数与对手武器 | [射击枪实战读片](references/shooter-combat.md) |
 | 鱿鱼滚行辨认、动作匹配、快鼓组接与实机 UI | [滚行辨认与实机 UI](references/roll-hud.md) |

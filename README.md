@@ -4,13 +4,13 @@
 
 | 要做什么 | 入口 | 从这里试 |
 | --- | --- | --- |
-| 选故事、改粗剪、设计声画关系 | [制片导演](skills/producer-director/SKILL.md) | [手法目录](skills/producer-director/references/methods.md) · [试映返修](skills/producer-director/references/first-view-revision.md) |
+| 选故事、改粗剪、精剪剪口与声音导演 | [制片导演](skills/producer-director/SKILL.md) | [决策仲裁与剪口](skills/producer-director/references/cut-decisions.md) · [摄影与表演](skills/producer-director/references/shot-and-performance.md) · [手法目录](skills/producer-director/references/methods.md) |
 | 看懂对战走位、交锋、回放和 HUD | [喷喷对战](skills/splatoon-edit/SKILL.md) | [视角练习](skills/splatoon-edit/references/scenes.md) · [逐帧核对](skills/splatoon-edit/references/time.md) |
 | 整理鲑鱼跑素材，分清救场、交蛋和团队结果 | [喷喷打工](skills/splatoon-salmon-edit/SKILL.md) | [局势手册](skills/splatoon-salmon-edit/references/field-guide.md) · [素材编排](skills/splatoon-salmon-edit/references/footage.md) |
 
 ## 在 Codex 里使用
 
-1. [下载 v1.1.1](https://github.com/poloe30/editing-skills/archive/refs/tags/v1.1.1.zip) 并解压。先阅读 [使用许可](LICENSE)。
+1. [下载 v1.2.0](https://github.com/poloe30/editing-skills/archive/refs/tags/v1.2.0.zip) 并解压。先阅读 [使用许可](LICENSE)。
 2. 把 `skills` 内的三个文件夹放到剪辑项目的 `.agents/skills/` 下，保持三个目录并列。已有同名技能时先对照，避免覆盖自己的改动。详见 [Codex 官方说明](https://developers.openai.com/codex/skills/)。
 3. 在该项目中打开 Codex，输入下列任一条。若暂时看不到，重启 Codex 再试。也可直接阅读各篇文档，用作剪辑检查表。
 
@@ -38,10 +38,15 @@ python -B scripts/trace_cut.py cut.csv --rates A=60 B=60
 
 示例中先出现 B，再由 A 和 B 共同占用一帧，最后只剩 A。表格反映的是时间线引用关系，画面是否被遮挡仍需看实际成片。
 
+### 独立导演能力评测集（隔离于运行时技能）
+
+仓库根目录 [evals/director/](evals/director/README.md) 包含 12 类去标识盲测案例、7 维 100 分加权 Rubric 与双盲打包/解盲脚本（`evals/director/scripts/run_blind_pack.py`），用于在相同模型与素材条件下横向对比无 Skill、`v1.1.1`、外部对照 Skill 与 `v1.2.0`。评测答案仅存放于隔离目录，不进入运行时技能上下文。
+
 ## 版本与使用范围
 
-当前版本 **v1.1.1**（细化动机回返边界、下沉 MAD 复杂演出至专项并补齐逐段变速回看与团灭留屏核查；旧版 `v1.0.0`、`v1.1.0` 标签保留）。采用手动发布，已下载的副本不会自动更新。引用具体版本时请保留版本号。
+当前版本 **v1.2.0**（导演决策仲裁、精剪剪口、摄影与表演、声音导演、跨体裁叙事与 12 类独立能力评测升级版；旧版 `v1.0.0`、`v1.1.0`、`v1.1.1` 标签保留）。采用手动发布，已下载的副本不会自动更新。引用具体版本时请保留版本号。
 
+* **v1.2.0 更新要点**：新增导演决策冲突仲裁与微观六切点剪口体系（`cut-decisions.md`）；新增按需加载的摄影、空间调度与表演指导专章（`shot-and-performance.md`）；将 `music.md` 升级为涵盖声源视角、静默与撤乐决策的声音导演规范；扩充跨体裁叙事、长篇段落依赖、审美命题/反参考与单变量盲测实验规范；巡检并隔离通用与游戏专项作用域；在 `evals/director/` 建立 12 类独立双盲能力评测套件。**说明**：本版本为技能规范架构升级，尚未完成等条件多模态实测，不做百分比提升声明。
 * **v1.1.1 更新要点**：将“禁止同类特效重复”细化为禁止无新意换皮套用、允许带新含义的叙事动机回返；将高规格 MAD 复杂计算演出从通用导演规范下沉至游戏专项，避免限制纪实/原声短片发挥；显式补齐逐段变速逐段回看与 WIPEOUT 实际留屏时间核查。
 * **v1.1.0 更新要点**：确立跨技能单一事实来源（交付/保帧/特效去重/三层配乐/喷喷共用视觉规范不再多处拷贝）；为三套技能新增“按阶段按需查阅路由表”以降低上下文负担；将 `splatoon-edit/SKILL.md` 瘦身约 60%，消除内部重复段落。
 
