@@ -1,0 +1,4 @@
+interface:
+  display_name: "制片导演"
+  short_description: "先组织观众期待和人物选择，再定剪法、音乐、分镜与制作成本，支持协作粗剪"
+  default_prompt: "使用 $producer-director 读懂我给的粗剪，先找观众能看到的变化和最弱的因果，再提出可比较的剪法。"

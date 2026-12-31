@@ -1,0 +1,4 @@
+interface:
+  display_name: "喷喷实机剪辑"
+  short_description: "喷喷实机读片、配乐与剪辑，按对战和鲑鱼跑分别处理动作与结果"
+  default_prompt: "请用 $splatoon-edit 先看这批素材，按需查官方和中文社区的对应演示，再独立选材、编排、剪辑和复审。"

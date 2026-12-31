@@ -1,0 +1,4 @@
+interface:
+  display_name: "喷喷打工剪辑"
+  short_description: "按鲑鱼跑的团队局势、动作与原声选材，配合乐句剪出险情、救场和笑点"
+  default_prompt: "请用 $splatoon-salmon-edit 看这批打工素材，分清个人操作与团队结果，按本次委托做选材、音乐编排或剪辑复审。"
